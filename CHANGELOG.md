@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.9.2
 
 ### Fixed
 - Headers and `Sec-MS-GEC-Version` match Edge 159 (`1-159.0.4402.55`).
