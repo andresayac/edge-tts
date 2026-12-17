@@ -190,6 +190,8 @@ const tts = new EdgeTTS({
 
 If the computer's clock is off, the service refuses the connection. In Node.js the library then reads the time from the server and retries once.
 
+The defaults match Edge 159. Edge 159 reads the voice list from `https://api.msedgeservices.com/tts/cognitiveservices/voices/list`, and since 1.9.2 `voicesUrl` can point there too. The default stays on `speech.platform.bing.com` because the new list describes the voices differently: other `VoiceTag` values, often empty, and names such as "Andrew Multilingual" instead of "AndrewMultilingual".
+
 ## API Reference
 
 ### Voice Management
