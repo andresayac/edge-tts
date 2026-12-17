@@ -157,7 +157,7 @@
             // NOTE: only works from Microsoft Edge (other user agents get 403).
             WSS_URL: "wss://api.msedgeservices.com/tts/cognitiveservices/websocket/v1",
             VOICES_URL: "https://speech.platform.bing.com/consumer/speech/synthesize/readaloud/voices/list",
-            VERSION_MS_GEC: "1-155.0.4283.45",
+            VERSION_MS_GEC: "1-159.0.4402.55",
             
             // Generate random token for cookies
             generateToken() {
@@ -169,7 +169,7 @@
             // Get headers for API requests
             getHeaders() {
                 return {
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
                     "Accept-Encoding": "gzip, deflate, br, zstd",
                     "Accept-Language": "en-US,en;q=0.9",
                     "Cookie": "MUID=" + this.generateToken()

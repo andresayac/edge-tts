@@ -181,7 +181,7 @@ Every option is optional. The defaults come from `Constants`, so when Microsoft 
 const tts = new EdgeTTS({
     wssUrl: 'wss://api.msedgeservices.com/tts/cognitiveservices/websocket/v1',
     voicesUrl: 'https://speech.platform.bing.com/consumer/speech/synthesize/readaloud/voices/list',
-    secMsGecVersion: '1-155.0.4283.45',
+    secMsGecVersion: '1-159.0.4402.55',
     headers: { 'User-Agent': '...' },   // Node.js only, added to the default headers
     timeout: 30000,                     // ms without data before giving up
     voicesCacheTtl: 600000,             // ms to reuse the voice list, 0 to always fetch it

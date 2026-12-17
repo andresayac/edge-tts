@@ -7,9 +7,9 @@ export const Constants = {
     WSS_URL: 'wss://api.msedgeservices.com/tts/cognitiveservices/websocket/v1',
     VOICES_URL: 'https://speech.platform.bing.com/consumer/speech/synthesize/readaloud/voices/list',
 
-    CHROMIUM_FULL_VERSION: '155.0.0.0',
-    CHROMIUM_MAJOR_VERSION: '155',
-    VERSION_MS_GEC: '1-155.0.4283.45',
+    CHROMIUM_FULL_VERSION: '159.0.0.0',
+    CHROMIUM_MAJOR_VERSION: '159',
+    VERSION_MS_GEC: '1-159.0.4402.55',
 
     token32() {
         const bytes = new Uint8Array(16);
@@ -23,7 +23,7 @@ export const Constants = {
 
     getBaseHeaders() {
         return {
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0',
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0',
             'Accept-Encoding': 'gzip, deflate, br, zstd',
             'Accept-Language': 'en-US,en;q=0.9',
             'Cookie': 'MUID=' + this.token32()
@@ -34,11 +34,11 @@ export const Constants = {
         'Pragma': 'no-cache',
         'Cache-Control': 'no-cache',
         'Origin': 'chrome-extension://jdiccldimpdaibmpdkjnbmckianbfold',
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0'
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0'
     },
 
     VOICE_HEADERS: {
-        'Sec-CH-UA': '"Microsoft Edge";v="155", "Chromium";v="155", "Not(A:Brand";v="24"',
+        'Sec-CH-UA': '"Microsoft Edge";v="159", "Not/A)Brand";v="8", "Chromium";v="159"',
         'Sec-CH-UA-Mobile': '?0',
         'Sec-CH-UA-Platform': '"Windows"',
         'Accept': '*/*',
