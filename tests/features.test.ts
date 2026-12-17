@@ -54,6 +54,8 @@ describe('constructor options', () => {
         expect((await tts.getVoicesByLanguage('en'))[0].ShortName).toBe('en-US-AriaNeural');
         expect((await tts.getVoicesByGender('Female')).length).toBe(1);
         expect(voiceRequests.length).toBe(1);
+        expect(voiceRequests[0].url.searchParams.get('TrustedClientToken')).toBe(Constants.TRUSTED_CLIENT_TOKEN);
+        expect(voiceRequests[0].url.searchParams.get('Ocp-Apim-Subscription-Key')).toBe(Constants.TRUSTED_CLIENT_TOKEN);
     });
 
     it('fetches voices every time when the cache is off', async () => {

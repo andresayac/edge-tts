@@ -91,6 +91,8 @@ export abstract class EdgeTTSCore {
         const url =
             `${this.options.voicesUrl ?? Constants.VOICES_URL}` +
             `?TrustedClientToken=${Constants.TRUSTED_CLIENT_TOKEN}` +
+            // NOTE: api.msedgeservices.com reads the token from here; speech.platform.bing.com ignores it.
+            `&Ocp-Apim-Subscription-Key=${Constants.TRUSTED_CLIENT_TOKEN}` +
             `&Sec-MS-GEC=${secMsGEC}` +
             `&Sec-MS-GEC-Version=${this.options.secMsGecVersion ?? Constants.VERSION_MS_GEC}`;
 
